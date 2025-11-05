@@ -47,6 +47,13 @@ def general_weighted_average(e):
 {subjects[8]}: {tle:.0f}
 {subjects[9]}: {ve:.0f}
     """
+
+    if gwa >= 75:
+        result = "You passed! Congratulations!"
+    else:
+        result = "You, unfortunately, did not pass"
+
     display(f'Name: {first_name} {last_name}', target="student_info")
     display(summary, target='summary')
     display(f'Your general weighted average is {gwa:.2f}', target='output', )
+    display(f'{result}', target='output', )
